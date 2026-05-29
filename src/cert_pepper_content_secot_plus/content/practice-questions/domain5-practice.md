@@ -716,7 +716,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q43.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is patch availability. Which choice most directly addresses the OT-specific risk?
+**Q43.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is patch availability. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is threat intelligence relevance to OT.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -728,6 +728,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of patch availability. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes threat intelligence relevance to OT in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -801,7 +803,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q48.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is applicability. Which choice most directly addresses the OT-specific risk?
+**Q48.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is applicability. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a water treatment plant where the immediate concern is remote pump station telemetry and the review focus is asset owner approval.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -813,6 +815,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of applicability. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes asset owner approval in the context of a water treatment plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -886,7 +890,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q53.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is dependency. Which choice most directly addresses the OT-specific risk?
+**Q53.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is dependency. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a rail operations center where the immediate concern is signaling network availability and the review focus is validated recovery steps.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -898,6 +902,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of dependency. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes validated recovery steps in the context of a rail operations center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -920,7 +926,7 @@ B is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q55.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is removable media scanning. Which option should the SecOT+ practitioner recommend?
+**Q55.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is removable media scanning. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a port facility where the immediate concern is crane PLC maintenance access and the review focus is controller lifecycle limitations.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Run full active vulnerability scans across every controller during production.
@@ -932,6 +938,8 @@ D) Use controlled kiosks, authorization, scanning, tracking, and sanitization fo
 **D) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 D is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of removable media scanning. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes controller lifecycle limitations in the context of a port facility, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -971,7 +979,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q58.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is mitigating control. Which choice most directly addresses the OT-specific risk?
+**Q58.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is mitigating control. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -983,6 +991,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of mitigating control. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1005,7 +1015,7 @@ D is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q60.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is kiosk. Which option should the SecOT+ practitioner recommend?
+**Q60.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is kiosk. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a wind farm operator where the immediate concern is turbine controller remote access and the review focus is zone and conduit boundaries.
 
 A) Patch immediately based only on CVE severity without process validation.
 B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.
@@ -1017,6 +1027,8 @@ D) Run full active vulnerability scans across every controller during production
 **B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 B is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of kiosk. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes zone and conduit boundaries in the context of a wind farm operator, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1056,7 +1068,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q63.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is compensating control. Which choice most directly addresses the OT-specific risk?
+**Q63.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is compensating control. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -1068,6 +1080,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of compensating control. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1090,7 +1104,7 @@ B is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q65.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is dedicated devices. Which option should the SecOT+ practitioner recommend?
+**Q65.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is dedicated devices. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to an electric utility SOC where the immediate concern is substation relay access and the review focus is segmented remote access.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Run full active vulnerability scans across every controller during production.
@@ -1102,6 +1116,8 @@ D) Use controlled kiosks, authorization, scanning, tracking, and sanitization fo
 **D) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 D is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of dedicated devices. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes segmented remote access in the context of an electric utility SOC, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1141,7 +1157,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q68.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is version management. Which choice most directly addresses the OT-specific risk?
+**Q68.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is version management. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is incident triage without process disruption.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -1153,6 +1169,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of version management. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes incident triage without process disruption in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1175,7 +1193,7 @@ D is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q70.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is authorization. Which option should the SecOT+ practitioner recommend?
+**Q70.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is authorization. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a pharmaceutical plant where the immediate concern is validated batch control systems and the review focus is engineering workstation hardening.
 
 A) Patch immediately based only on CVE severity without process validation.
 B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.
@@ -1187,6 +1205,8 @@ D) Run full active vulnerability scans across every controller during production
 **B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 B is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of authorization. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes engineering workstation hardening in the context of a pharmaceutical plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1226,7 +1246,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q73.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is maintenance window. Which choice most directly addresses the OT-specific risk?
+**Q73.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is maintenance window. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to an airport facilities team where the immediate concern is baggage handling control networks and the review focus is compensating controls for legacy devices.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -1238,6 +1258,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of maintenance window. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes compensating controls for legacy devices in the context of an airport facilities team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1260,7 +1282,7 @@ B is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q75.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is tracking. Which option should the SecOT+ practitioner recommend?
+**Q75.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is tracking. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is threat intelligence relevance to OT.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Run full active vulnerability scans across every controller during production.
@@ -1272,6 +1294,8 @@ D) Use controlled kiosks, authorization, scanning, tracking, and sanitization fo
 **D) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 D is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of tracking. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes threat intelligence relevance to OT in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1311,7 +1335,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q78.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is rollback plan. Which choice most directly addresses the OT-specific risk?
+**Q78.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is rollback plan. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -1323,6 +1347,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of rollback plan. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1345,7 +1371,7 @@ D is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q80.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is sanitization. Which option should the SecOT+ practitioner recommend?
+**Q80.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is sanitization. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a water treatment plant where the immediate concern is remote pump station telemetry and the review focus is asset owner approval.
 
 A) Patch immediately based only on CVE severity without process validation.
 B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.
@@ -1357,6 +1383,8 @@ D) Run full active vulnerability scans across every controller during production
 **B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 B is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of sanitization. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes asset owner approval in the context of a water treatment plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1396,7 +1424,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q83.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is patch availability. Which choice most directly addresses the OT-specific risk?
+**Q83.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is patch availability. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is engineering workstation hardening.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -1408,6 +1436,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of patch availability. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes engineering workstation hardening in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1430,7 +1460,7 @@ B is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q85.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is write blocker. Which option should the SecOT+ practitioner recommend?
+**Q85.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is write blocker. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a rail operations center where the immediate concern is signaling network availability and the review focus is validated recovery steps.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Run full active vulnerability scans across every controller during production.
@@ -1442,6 +1472,8 @@ D) Use controlled kiosks, authorization, scanning, tracking, and sanitization fo
 **D) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 D is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of write blocker. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes validated recovery steps in the context of a rail operations center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1481,7 +1513,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q88.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is applicability. Which choice most directly addresses the OT-specific risk?
+**Q88.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is applicability. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to an airport facilities team where the immediate concern is baggage handling control networks and the review focus is threat intelligence relevance to OT.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -1493,6 +1525,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of applicability. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes threat intelligence relevance to OT in the context of an airport facilities team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1515,7 +1549,7 @@ D is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q90.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is device authentication. Which option should the SecOT+ practitioner recommend?
+**Q90.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is device authentication. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Patch immediately based only on CVE severity without process validation.
 B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.
@@ -1527,6 +1561,8 @@ D) Run full active vulnerability scans across every controller during production
 **B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 B is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of device authentication. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1566,7 +1602,7 @@ B is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q93.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is dependency. Which choice most directly addresses the OT-specific risk?
+**Q93.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is dependency. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is asset owner approval.
 
 A) Ignore asset ownership because CMDB records already contain IP addresses.
 B) Permit any vendor laptop if it has current antivirus signatures.
@@ -1578,6 +1614,8 @@ D) Triage vulnerabilities by applicability, exposure, exploitability, severity, 
 **D) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 D is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of dependency. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes asset owner approval in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1600,7 +1638,7 @@ B is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q95.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is temporary external connection. Which option should the SecOT+ practitioner recommend?
+**Q95.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is temporary external connection. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Run full active vulnerability scans across every controller during production.
@@ -1612,6 +1650,8 @@ D) Use controlled kiosks, authorization, scanning, tracking, and sanitization fo
 **D) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 D is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of temporary external connection. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1651,7 +1691,7 @@ D is correct because 5.2 focuses on security operations data analysis; in OT, th
 
 ---
 
-**Q98.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is mitigating control. Which choice most directly addresses the OT-specific risk?
+**Q98.** At a food plant, a critical HMI has a high CVE but the vendor says the patch is untested. The team is working under SecOT+ objective 5.3 (vulnerability remediation role) and the key concept is mitigating control. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is validated recovery steps.
 
 A) Tune SIEM rules by suppressing all noisy OT protocol alerts.
 B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.
@@ -1663,6 +1703,8 @@ D) Permit any vendor laptop if it has current antivirus signatures.
 **B) Triage vulnerabilities by applicability, exposure, exploitability, severity, and process impact.**
 
 B is correct because 5.3 focuses on vulnerability remediation role; in OT, the response must account for safety, reliability, validated operations, and the specific role of mitigating control. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes validated recovery steps in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1685,7 +1727,7 @@ D is correct because 5.4 focuses on vulnerability management techniques; in OT, 
 
 ---
 
-**Q100.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is geolocation. Which option should the SecOT+ practitioner recommend?
+**Q100.** At a water treatment plant, SIEM alerts increased after a firewall rule tuning change. The team is working under SecOT+ objective 5.5 (portable device security) and the key concept is geolocation. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is incident triage without process disruption.
 
 A) Patch immediately based only on CVE severity without process validation.
 B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.
@@ -1697,5 +1739,7 @@ D) Run full active vulnerability scans across every controller during production
 **B) Use controlled kiosks, authorization, scanning, tracking, and sanitization for portable devices.**
 
 B is correct because 5.5 focuses on portable device security; in OT, the response must account for safety, reliability, validated operations, and the specific role of geolocation. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes incident triage without process disruption in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>

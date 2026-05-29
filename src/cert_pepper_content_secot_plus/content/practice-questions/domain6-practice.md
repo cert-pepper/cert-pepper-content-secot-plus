@@ -1039,7 +1039,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q62.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is cybersecurity response. Which control or process BEST fits the situation?
+**Q62.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is cybersecurity response. Which control or process BEST fits the situation? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Use decision matrices for declaration, shutdown, payment, and escalation before irreversible actions.
 B) Let IT responders handle the incident without operations or engineering coordination.
@@ -1051,6 +1051,8 @@ D) Reconnect IT and OT as soon as malware is removed from one workstation.
 **A) Use decision matrices for declaration, shutdown, payment, and escalation before irreversible actions.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of cybersecurity response. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1090,7 +1092,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q65.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is baseline deviation. Which option should the SecOT+ practitioner recommend?
+**Q65.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is baseline deviation. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to an electric utility SOC where the immediate concern is substation relay access and the review focus is segmented remote access.
 
 A) Power off every controller immediately before checking process safety.
 B) Let IT responders handle the incident without operations or engineering coordination.
@@ -1102,6 +1104,8 @@ D) Delay required external notifications until after the postmortem is complete.
 **C) Validate restored devices and process behavior before returning the system to normal operation.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of baseline deviation. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes segmented remote access in the context of an electric utility SOC, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1141,7 +1145,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q68.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is physical response. Which choice most directly addresses the OT-specific risk?
+**Q68.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is physical response. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is incident triage without process disruption.
 
 A) Collect process, host, network, and user data with chain of custody and minimal operational impact.
 B) Skip evidence handling because restoring production is the only priority.
@@ -1153,6 +1157,8 @@ D) Delay required external notifications until after the postmortem is complete.
 **A) Collect process, host, network, and user data with chain of custody and minimal operational impact.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of physical response. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes incident triage without process disruption in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1192,7 +1198,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q71.** At a gas compressor station, control view is lost while field equipment continues running. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is flow data. Which response is the BEST next step?
+**Q71.** At a gas compressor station, control view is lost while field equipment continues running. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is flow data. Which response is the BEST next step? In this variant, apply the same decision to a port facility where the immediate concern is crane PLC maintenance access and the review focus is controller lifecycle limitations.
 
 A) Let IT responders handle the incident without operations or engineering coordination.
 B) Skip evidence handling because restoring production is the only priority.
@@ -1204,6 +1210,8 @@ D) Power off every controller immediately before checking process safety.
 **C) Follow PICERL while coordinating cyber and physical response with operations and safety leads.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of flow data. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes controller lifecycle limitations in the context of a port facility, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1243,7 +1251,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q74.** At a power generation site, incident responders arrive with limited process safety context. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is emergency services. Which action best preserves safety and operations while improving security?
+**Q74.** At a power generation site, incident responders arrive with limited process safety context. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is emergency services. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Contain by isolating affected paths or accounts while preserving safe process state.
 B) Reconnect IT and OT as soon as malware is removed from one workstation.
@@ -1255,6 +1263,8 @@ D) Power off every controller immediately before checking process safety.
 **A) Contain by isolating affected paths or accounts while preserving safe process state.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of emergency services. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1294,7 +1304,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q77.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is firewall logs. Which control or process BEST fits the situation?
+**Q77.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is firewall logs. Which control or process BEST fits the situation? In this variant, apply the same decision to a district energy provider where the immediate concern is chiller plant automation and the review focus is supply-chain maintenance risk.
 
 A) Skip evidence handling because restoring production is the only priority.
 B) Reconnect IT and OT as soon as malware is removed from one workstation.
@@ -1306,6 +1316,8 @@ D) Let IT responders handle the incident without operations or engineering coord
 **C) Use decision matrices for declaration, shutdown, payment, and escalation before irreversible actions.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of firewall logs. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes supply-chain maintenance risk in the context of a district energy provider, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1345,7 +1357,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q80.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is ESD. Which option should the SecOT+ practitioner recommend?
+**Q80.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is ESD. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a water treatment plant where the immediate concern is remote pump station telemetry and the review focus is asset owner approval.
 
 A) Validate restored devices and process behavior before returning the system to normal operation.
 B) Delay required external notifications until after the postmortem is complete.
@@ -1357,6 +1369,8 @@ D) Let IT responders handle the incident without operations or engineering coord
 **A) Validate restored devices and process behavior before returning the system to normal operation.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of ESD. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes asset owner approval in the context of a water treatment plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1396,7 +1410,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q83.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is ICS protocols. Which choice most directly addresses the OT-specific risk?
+**Q83.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is ICS protocols. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is passive monitoring constraints.
 
 A) Reconnect IT and OT as soon as malware is removed from one workstation.
 B) Delay required external notifications until after the postmortem is complete.
@@ -1408,6 +1422,8 @@ D) Skip evidence handling because restoring production is the only priority.
 **C) Collect process, host, network, and user data with chain of custody and minimal operational impact.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of ICS protocols. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes passive monitoring constraints in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1447,7 +1463,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q86.** At a gas compressor station, control view is lost while field equipment continues running. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is crisis management. Which response is the BEST next step?
+**Q86.** At a gas compressor station, control view is lost while field equipment continues running. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is crisis management. Which response is the BEST next step? In this variant, apply the same decision to a pharmaceutical plant where the immediate concern is validated batch control systems and the review focus is engineering workstation hardening.
 
 A) Follow PICERL while coordinating cyber and physical response with operations and safety leads.
 B) Power off every controller immediately before checking process safety.
@@ -1459,6 +1475,8 @@ D) Skip evidence handling because restoring production is the only priority.
 **A) Follow PICERL while coordinating cyber and physical response with operations and safety leads.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of crisis management. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes engineering workstation hardening in the context of a pharmaceutical plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1498,7 +1516,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q89.** At a power generation site, incident responders arrive with limited process safety context. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is packet capture. Which action best preserves safety and operations while improving security?
+**Q89.** At a power generation site, incident responders arrive with limited process safety context. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is packet capture. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to an airport facilities team where the immediate concern is baggage handling control networks and the review focus is compensating controls for legacy devices.
 
 A) Delay required external notifications until after the postmortem is complete.
 B) Power off every controller immediately before checking process safety.
@@ -1510,6 +1528,8 @@ D) Reconnect IT and OT as soon as malware is removed from one workstation.
 **C) Contain by isolating affected paths or accounts while preserving safe process state.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of packet capture. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes compensating controls for legacy devices in the context of an airport facilities team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1549,7 +1569,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q92.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is facilities coordination. Which control or process BEST fits the situation?
+**Q92.** At a manufacturing facility, ransomware is detected on an engineering workstation near production. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is facilities coordination. Which control or process BEST fits the situation? In this variant, apply the same decision to a wind farm operator where the immediate concern is turbine controller remote access and the review focus is zone and conduit boundaries.
 
 A) Use decision matrices for declaration, shutdown, payment, and escalation before irreversible actions.
 B) Let IT responders handle the incident without operations or engineering coordination.
@@ -1561,6 +1581,8 @@ D) Reconnect IT and OT as soon as malware is removed from one workstation.
 **A) Use decision matrices for declaration, shutdown, payment, and escalation before irreversible actions.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of facilities coordination. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes zone and conduit boundaries in the context of a wind farm operator, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1600,7 +1622,7 @@ A is correct because 6.4 focuses on IR and handling; in OT, the response must ac
 
 ---
 
-**Q95.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is IDS. Which option should the SecOT+ practitioner recommend?
+**Q95.** At a chemical process plant, recovery could restart a process before validation is complete. The team is working under SecOT+ objective 6.5 (IR data set analysis) and the key concept is IDS. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Power off every controller immediately before checking process safety.
 B) Let IT responders handle the incident without operations or engineering coordination.
@@ -1612,6 +1634,8 @@ D) Delay required external notifications until after the postmortem is complete.
 **C) Validate restored devices and process behavior before returning the system to normal operation.**
 
 C is correct because 6.5 focuses on IR data set analysis; in OT, the response must account for safety, reliability, validated operations, and the specific role of IDS. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1651,7 +1675,7 @@ C is correct because 6.1 focuses on incident management frameworks; in OT, the r
 
 ---
 
-**Q98.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is mutual aid. Which choice most directly addresses the OT-specific risk?
+**Q98.** At a water utility, operators suspect unauthorized set point changes after a vendor visit. The team is working under SecOT+ objective 6.2 (incident management considerations) and the key concept is mutual aid. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a manufacturing line where the immediate concern is robot cell safety interlocks and the review focus is vendor maintenance controls.
 
 A) Collect process, host, network, and user data with chain of custody and minimal operational impact.
 B) Skip evidence handling because restoring production is the only priority.
@@ -1663,6 +1687,8 @@ D) Delay required external notifications until after the postmortem is complete.
 **A) Collect process, host, network, and user data with chain of custody and minimal operational impact.**
 
 A is correct because 6.2 focuses on incident management considerations; in OT, the response must account for safety, reliability, validated operations, and the specific role of mutual aid. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes vendor maintenance controls in the context of a manufacturing line, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 

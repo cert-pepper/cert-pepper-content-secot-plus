@@ -699,7 +699,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q42.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Stuxnet. Which control or process BEST fits the situation?
+**Q42.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Stuxnet. Which control or process BEST fits the situation? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
@@ -712,11 +712,13 @@ D) Correlate actor, capability, infrastructure, and victim context using a struc
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Stuxnet. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q43.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is insider threat. Which choice most directly addresses the OT-specific risk?
+**Q43.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is insider threat. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is threat intelligence relevance to OT.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.
@@ -728,6 +730,8 @@ D) Ignore indirect incidents because they did not begin in OT networks.
 **B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of insider threat. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes threat intelligence relevance to OT in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -767,7 +771,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q46.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is TRISIS. Which response is the BEST next step?
+**Q46.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is TRISIS. Which response is the BEST next step? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use social media claims as the sole basis for shutdown decisions.
@@ -780,11 +784,13 @@ D) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain b
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of TRISIS. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q47.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is hacktivist. Which control or process BEST fits the situation?
+**Q47.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is hacktivist. Which control or process BEST fits the situation? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.
@@ -796,6 +802,8 @@ D) Treat IT malware indicators as automatically sufficient for PLC compromise at
 **B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of hacktivist. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -835,7 +843,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q50.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is BlackEnergy. Which option should the SecOT+ practitioner recommend?
+**Q50.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is BlackEnergy. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a manufacturing line where the immediate concern is robot cell safety interlocks and the review focus is vendor maintenance controls.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Block every protocol named in the report without checking local process dependencies.
@@ -848,11 +856,13 @@ D) Translate intelligence into detections, hunts, and control improvements that 
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of BlackEnergy. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes vendor maintenance controls in the context of a manufacturing line, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q51.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is APT. Which response is the BEST next step?
+**Q51.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is APT. Which response is the BEST next step? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is passive monitoring constraints.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.
@@ -864,6 +874,8 @@ D) Use social media claims as the sole basis for shutdown decisions.
 **B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of APT. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes passive monitoring constraints in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -903,7 +915,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q54.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is FrostyGoop. Which action best preserves safety and operations while improving security?
+**Q54.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is FrostyGoop. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a pharmaceutical plant where the immediate concern is validated batch control systems and the review focus is engineering workstation hardening.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Publish internal IOCs externally before validation and incident coordination.
@@ -916,11 +928,13 @@ D) Use trusted sources such as ISACs, OEM advisories, government agencies, and v
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of FrostyGoop. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes engineering workstation hardening in the context of a pharmaceutical plant, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q55.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is espionage. Which option should the SecOT+ practitioner recommend?
+**Q55.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is espionage. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a port facility where the immediate concern is crane PLC maintenance access and the review focus is controller lifecycle limitations.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.
@@ -932,6 +946,8 @@ D) Block every protocol named in the report without checking local process depen
 **B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of espionage. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes controller lifecycle limitations in the context of a port facility, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -971,7 +987,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q58.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Industroyer. Which choice most directly addresses the OT-specific risk?
+**Q58.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Industroyer. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Ignore indirect incidents because they did not begin in OT networks.
@@ -984,11 +1000,13 @@ D) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed O
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Industroyer. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q59.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is extortion. Which action best preserves safety and operations while improving security?
+**Q59.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is extortion. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is threat intelligence relevance to OT.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.
@@ -1000,6 +1018,8 @@ D) Publish internal IOCs externally before validation and incident coordination.
 **B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of extortion. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes threat intelligence relevance to OT in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1039,7 +1059,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q62.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Colonial Pipeline. Which control or process BEST fits the situation?
+**Q62.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Colonial Pipeline. Which control or process BEST fits the situation? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
@@ -1052,11 +1072,13 @@ D) Correlate actor, capability, infrastructure, and victim context using a struc
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Colonial Pipeline. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q63.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is remote access. Which choice most directly addresses the OT-specific risk?
+**Q63.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is remote access. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.
@@ -1068,6 +1090,8 @@ D) Ignore indirect incidents because they did not begin in OT networks.
 **B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of remote access. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1107,7 +1131,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q66.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is SolarWinds. Which response is the BEST next step?
+**Q66.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is SolarWinds. Which response is the BEST next step? In this variant, apply the same decision to a manufacturing line where the immediate concern is robot cell safety interlocks and the review focus is vendor maintenance controls.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use social media claims as the sole basis for shutdown decisions.
@@ -1120,11 +1144,13 @@ D) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain b
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of SolarWinds. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes vendor maintenance controls in the context of a manufacturing line, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q67.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is removable media. Which control or process BEST fits the situation?
+**Q67.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is removable media. Which control or process BEST fits the situation? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is passive monitoring constraints.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.
@@ -1136,6 +1162,8 @@ D) Treat IT malware indicators as automatically sufficient for PLC compromise at
 **B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of removable media. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes passive monitoring constraints in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1175,7 +1203,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q70.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Maersk. Which option should the SecOT+ practitioner recommend?
+**Q70.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Maersk. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a pharmaceutical plant where the immediate concern is validated batch control systems and the review focus is engineering workstation hardening.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Block every protocol named in the report without checking local process dependencies.
@@ -1188,11 +1216,13 @@ D) Translate intelligence into detections, hunts, and control improvements that 
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Maersk. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes engineering workstation hardening in the context of a pharmaceutical plant, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q71.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is supply chain. Which response is the BEST next step?
+**Q71.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is supply chain. Which response is the BEST next step? In this variant, apply the same decision to a port facility where the immediate concern is crane PLC maintenance access and the review focus is controller lifecycle limitations.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.
@@ -1204,6 +1234,8 @@ D) Use social media claims as the sole basis for shutdown decisions.
 **B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of supply chain. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes controller lifecycle limitations in the context of a port facility, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1243,7 +1275,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q74.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is AcidRain. Which action best preserves safety and operations while improving security?
+**Q74.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is AcidRain. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Publish internal IOCs externally before validation and incident coordination.
@@ -1256,11 +1288,13 @@ D) Use trusted sources such as ISACs, OEM advisories, government agencies, and v
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of AcidRain. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q75.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is lateral movement. Which option should the SecOT+ practitioner recommend?
+**Q75.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is lateral movement. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is threat intelligence relevance to OT.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.
@@ -1272,6 +1306,8 @@ D) Block every protocol named in the report without checking local process depen
 **B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of lateral movement. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes threat intelligence relevance to OT in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1311,7 +1347,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q78.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is CrowdStrike 2024. Which choice most directly addresses the OT-specific risk?
+**Q78.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is CrowdStrike 2024. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Ignore indirect incidents because they did not begin in OT networks.
@@ -1324,11 +1360,13 @@ D) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed O
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of CrowdStrike 2024. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q79.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is IT-to-OT pivot. Which action best preserves safety and operations while improving security?
+**Q79.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is IT-to-OT pivot. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is change windows and rollback planning.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.
@@ -1340,6 +1378,8 @@ D) Publish internal IOCs externally before validation and incident coordination.
 **B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of IT-to-OT pivot. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes change windows and rollback planning in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1379,7 +1419,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q82.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Stuxnet. Which control or process BEST fits the situation?
+**Q82.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Stuxnet. Which control or process BEST fits the situation? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is validated recovery steps.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
@@ -1392,11 +1432,13 @@ D) Correlate actor, capability, infrastructure, and victim context using a struc
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Stuxnet. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 3 emphasizes validated recovery steps in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q83.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is insider threat. Which choice most directly addresses the OT-specific risk?
+**Q83.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is insider threat. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is engineering workstation hardening.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.
@@ -1408,6 +1450,8 @@ D) Ignore indirect incidents because they did not begin in OT networks.
 **B) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed OT pathways.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of insider threat. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes engineering workstation hardening in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1447,7 +1491,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q86.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is TRISIS. Which response is the BEST next step?
+**Q86.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is TRISIS. Which response is the BEST next step? In this variant, apply the same decision to a port facility where the immediate concern is crane PLC maintenance access and the review focus is compensating controls for legacy devices.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use social media claims as the sole basis for shutdown decisions.
@@ -1460,11 +1504,13 @@ D) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain b
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of TRISIS. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 3 emphasizes compensating controls for legacy devices in the context of a port facility, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q87.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is hacktivist. Which control or process BEST fits the situation?
+**Q87.** At a oil terminal, a third-party remote support account shows abnormal sessions. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is hacktivist. Which control or process BEST fits the situation? In this variant, apply the same decision to a mining operation where the immediate concern is haulage system monitoring and the review focus is evidence preservation during outages.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.
@@ -1476,6 +1522,8 @@ D) Treat IT malware indicators as automatically sufficient for PLC compromise at
 **B) Correlate actor, capability, infrastructure, and victim context using a structured model such as Diamond Model.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of hacktivist. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes evidence preservation during outages in the context of a mining operation, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1515,7 +1563,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q90.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is BlackEnergy. Which option should the SecOT+ practitioner recommend?
+**Q90.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is BlackEnergy. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a refinery engineering group where the immediate concern is safety instrumented system changes and the review focus is supply-chain maintenance risk.
 
 A) Publish internal IOCs externally before validation and incident coordination.
 B) Block every protocol named in the report without checking local process dependencies.
@@ -1528,11 +1576,13 @@ D) Translate intelligence into detections, hunts, and control improvements that 
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of BlackEnergy. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 3 emphasizes supply-chain maintenance risk in the context of a refinery engineering group, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q91.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is APT. Which response is the BEST next step?
+**Q91.** At a electric utility SOC, a report references new TTPs against engineering workstations. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is APT. Which response is the BEST next step? In this variant, apply the same decision to a wind farm operator where the immediate concern is turbine controller remote access and the review focus is safety before confidentiality.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.
@@ -1544,6 +1594,8 @@ D) Use social media claims as the sole basis for shutdown decisions.
 **B) Map indicators and behaviors to ATT&CK for ICS and the ICS Cyber Kill Chain before choosing defenses.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of APT. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes safety before confidentiality in the context of a wind farm operator, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1583,7 +1635,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q94.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is FrostyGoop. Which action best preserves safety and operations while improving security?
+**Q94.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is FrostyGoop. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a municipal traffic center where the immediate concern is signal controller field cabinets and the review focus is segmented remote access.
 
 A) Ignore indirect incidents because they did not begin in OT networks.
 B) Publish internal IOCs externally before validation and incident coordination.
@@ -1596,11 +1648,13 @@ D) Use trusted sources such as ISACs, OEM advisories, government agencies, and v
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of FrostyGoop. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 3 emphasizes segmented remote access in the context of a municipal traffic center, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q95.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is espionage. Which option should the SecOT+ practitioner recommend?
+**Q95.** At a transportation operator, an ISAC advisory describes exploitation of an OT gateway. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is espionage. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a water treatment plant where the immediate concern is remote pump station telemetry and the review focus is vendor maintenance controls.
 
 A) Use social media claims as the sole basis for shutdown decisions.
 B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.
@@ -1612,6 +1666,8 @@ D) Block every protocol named in the report without checking local process depen
 **B) Translate intelligence into detections, hunts, and control improvements that do not disrupt process safety.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of espionage. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes vendor maintenance controls in the context of a water treatment plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1651,7 +1707,7 @@ B is correct because 3.1 focuses on threat intelligence foundations; in OT, the 
 
 ---
 
-**Q98.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Industroyer. Which choice most directly addresses the OT-specific risk?
+**Q98.** At a manufacturing SOC, a YARA rule matches a suspicious file delivered by removable media. The team is working under SecOT+ objective 3.2 (historical OT cyber events) and the key concept is Industroyer. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a pipeline control center where the immediate concern is compressor station communications and the review focus is validated recovery steps.
 
 A) Treat IT malware indicators as automatically sufficient for PLC compromise attribution.
 B) Ignore indirect incidents because they did not begin in OT networks.
@@ -1664,11 +1720,13 @@ D) Prioritize IOCs and TTPs that apply to the site asset inventory and exposed O
 
 D is correct because 3.2 focuses on historical OT cyber events; in OT, the response must account for safety, reliability, validated operations, and the specific role of Industroyer. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
 
+Variant 3 emphasizes validated recovery steps in the context of a pipeline control center, so the correct option remains the one that best preserves safe, reliable OT operations.
+
 </details>
 
 ---
 
-**Q99.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is extortion. Which action best preserves safety and operations while improving security?
+**Q99.** At a municipal water plant, operators report process anomalies after a vendor laptop visit. The team is working under SecOT+ objective 3.3 (OT threat landscapes) and the key concept is extortion. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is engineering workstation hardening.
 
 A) Block every protocol named in the report without checking local process dependencies.
 B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.
@@ -1680,6 +1738,8 @@ D) Publish internal IOCs externally before validation and incident coordination.
 **B) Use trusted sources such as ISACs, OEM advisories, government agencies, and validated threat feeds.**
 
 B is correct because 3.3 focuses on OT threat landscapes; in OT, the response must account for safety, reliability, validated operations, and the specific role of extortion. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 3 emphasizes engineering workstation hardening in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 

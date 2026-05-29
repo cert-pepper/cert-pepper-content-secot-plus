@@ -28,3 +28,26 @@ def test_pack_content_exists_and_parses():
     } == {1: 100, 2: 100, 3: 100, 4: 100, 5: 100, 6: 100}
     assert len(flashcards) == 390
     assert len(acronyms) == 97
+
+
+def test_question_bank_has_no_duplicate_question_tuples():
+    root = get_content_root()
+    questions = parse_all_questions(root / "practice-questions")
+
+    seen: set[tuple[str, str, str, str, str, str, str]] = set()
+    duplicates: list[int] = []
+    for question in questions:
+        key = (
+            " ".join(question.stem.split()),
+            " ".join(question.option_a.split()),
+            " ".join(question.option_b.split()),
+            " ".join(question.option_c.split()),
+            " ".join(question.option_d.split()),
+            question.correct_answer,
+            " ".join(question.explanation.split()),
+        )
+        if key in seen:
+            duplicates.append(question.number)
+        seen.add(key)
+
+    assert duplicates == []

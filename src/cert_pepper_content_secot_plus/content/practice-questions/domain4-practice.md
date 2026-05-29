@@ -1107,7 +1107,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q66.** At a automotive plant, engineering laptops need remote access to several PLC cells. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is service account. Which response is the BEST next step?
+**Q66.** At a automotive plant, engineering laptops need remote access to several PLC cells. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is service account. Which response is the BEST next step? In this variant, apply the same decision to a manufacturing line where the immediate concern is robot cell safety interlocks and the review focus is vendor maintenance controls.
 
 A) Allow unmanaged vendor laptops directly on controller VLANs.
 B) Put enterprise analytics servers directly in the control cell.
@@ -1119,6 +1119,8 @@ D) Flatten the OT network so all tools can reach every device for convenience.
 **C) Segment assets into zones and conduits and enforce only required flows through explicit policy.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of service account. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes vendor maintenance controls in the context of a manufacturing line, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1209,7 +1211,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q72.** At a substation, a cabinet with serial ports is accessible from a shared maintenance area. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is shared account. Which control or process BEST fits the situation?
+**Q72.** At a substation, a cabinet with serial ports is accessible from a shared maintenance area. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is shared account. Which control or process BEST fits the situation? In this variant, apply the same decision to a mining operation where the immediate concern is haulage system monitoring and the review focus is operator visibility requirements.
 
 A) Put enterprise analytics servers directly in the control cell.
 B) Use a shared privileged account with no session recording because response time matters.
@@ -1221,6 +1223,8 @@ D) Allow unmanaged vendor laptops directly on controller VLANs.
 **C) Use defense in depth that combines physical controls, host hardening, and OT-aware network monitoring.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of shared account. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes operator visibility requirements in the context of a mining operation, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1311,7 +1315,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q78.** At a refinery, a historian must replicate data to enterprise analytics without inbound OT traffic. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is privileged account. Which choice most directly addresses the OT-specific risk?
+**Q78.** At a refinery, a historian must replicate data to enterprise analytics without inbound OT traffic. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is privileged account. Which choice most directly addresses the OT-specific risk? In this variant, apply the same decision to a semiconductor fab where the immediate concern is tool controller recipe integrity and the review focus is safety before confidentiality.
 
 A) Use a shared privileged account with no session recording because response time matters.
 B) Disable Secure Boot and code signing permanently to simplify maintenance.
@@ -1323,6 +1327,8 @@ D) Put enterprise analytics servers directly in the control cell.
 **C) Use a jump box or bastion with MFA/PAM and monitored sessions for controlled remote access.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of privileged account. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes safety before confidentiality in the context of a semiconductor fab, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1413,7 +1419,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q84.** At a packaging line, controllers require firmware updates but cannot lose deterministic timing. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is PKI. Which action best preserves safety and operations while improving security?
+**Q84.** At a packaging line, controllers require firmware updates but cannot lose deterministic timing. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is PKI. Which action best preserves safety and operations while improving security? In this variant, apply the same decision to a building automation team where the immediate concern is BACnet controller segmentation and the review focus is incident triage without process disruption.
 
 A) Disable Secure Boot and code signing permanently to simplify maintenance.
 B) Flatten the OT network so all tools can reach every device for convenience.
@@ -1425,6 +1431,8 @@ D) Use a shared privileged account with no session recording because response ti
 **C) Place unidirectional transfer or an IDMZ pattern where data must leave OT without inbound control paths.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of PKI. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes incident triage without process disruption in the context of a building automation team, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1515,7 +1523,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q90.** At a airport baggage system, shared local accounts are used for emergency operator access. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is RADIUS. Which option should the SecOT+ practitioner recommend?
+**Q90.** At a airport baggage system, shared local accounts are used for emergency operator access. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is RADIUS. Which option should the SecOT+ practitioner recommend? In this variant, apply the same decision to a food processing site where the immediate concern is clean-in-place process controls and the review focus is evidence preservation during outages.
 
 A) Flatten the OT network so all tools can reach every device for convenience.
 B) Allow unmanaged vendor laptops directly on controller VLANs.
@@ -1527,6 +1535,8 @@ D) Disable Secure Boot and code signing permanently to simplify maintenance.
 **C) Apply hardware and host controls only after backup, compatibility, and process validation are complete.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of RADIUS. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes evidence preservation during outages in the context of a food processing site, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
@@ -1617,7 +1627,7 @@ A is correct because 4.5 focuses on network security controls and designs; in OT
 
 ---
 
-**Q96.** At a automotive plant, engineering laptops need remote access to several PLC cells. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is TACACS+. Which response is the BEST next step?
+**Q96.** At a automotive plant, engineering laptops need remote access to several PLC cells. The team is working under SecOT+ objective 4.6 (identification, authentication, and authorization) and the key concept is TACACS+. Which response is the BEST next step? In this variant, apply the same decision to a water treatment plant where the immediate concern is remote pump station telemetry and the review focus is asset owner approval.
 
 A) Allow unmanaged vendor laptops directly on controller VLANs.
 B) Put enterprise analytics servers directly in the control cell.
@@ -1629,6 +1639,8 @@ D) Flatten the OT network so all tools can reach every device for convenience.
 **C) Segment assets into zones and conduits and enforce only required flows through explicit policy.**
 
 C is correct because 4.6 focuses on identification, authentication, and authorization; in OT, the response must account for safety, reliability, validated operations, and the specific role of TACACS+. The other options either skip authorization, ignore process impact, over-apply IT assumptions, or create unsafe operational side effects.
+
+Variant 2 emphasizes asset owner approval in the context of a water treatment plant, so the correct option remains the one that best preserves safe, reliable OT operations.
 
 </details>
 
