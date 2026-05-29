@@ -1,0 +1,24 @@
+code: "SOT-001"
+name: "CompTIA SecOT+ SOT-001 V1"
+vendor: "CompTIA"
+passing_score: 750
+max_score: 900
+domains:
+  - number: 1
+    name: "OT Systems and Safety Foundations"
+    weight_pct: 14.0
+  - number: 2
+    name: "OT Risk Management"
+    weight_pct: 17.0
+  - number: 3
+    name: "OT Threat Intelligence"
+    weight_pct: 14.0
+  - number: 4
+    name: "OT Cybersecurity Architecture, Design, and Engineering"
+    weight_pct: 18.0
+  - number: 5
+    name: "OT Security Operations"
+    weight_pct: 22.0
+  - number: 6
+    name: "OT Incident Management"
+    weight_pct: 15.0
